@@ -16,8 +16,7 @@ def download_data(
     url="https://osf.io/q7vhy/download",
     datadir="view0",
 ):
-    # # @title Download the data
-
+    # Download the data
     if not os.path.exists(fname):
         r = requests.get(url, allow_redirects=True)
         with open(fname, "wb") as ftar:

@@ -1,16 +1,12 @@
-import pdb
-import os
 import numpy as np
 
 import re
-import glob
 import warnings
 from pathlib import Path
 
 import torch
 import torch.nn as nn
-from torch import optim
-from torch.utils.data import DataLoader, random_split
+from torch.utils.data import DataLoader
 
 from tqdm.auto import tqdm  # auto-selects notebook widget if available
 from unet import UNet
@@ -397,10 +393,14 @@ def eval_net(
         nlandmarks = loader.dataset.dataset.nlandmarks  # type: ignore[arg-type]
     err_dist = torch.nan * torch.ones(ninput, nlandmarks, device=device)
     img_ids = torch.nan * torch.ones(ninput, device=device)
+    loc_preds_all = torch.nan * torch.ones(ninput, nlandmarks, 2, device=device)
+
     start_i = 0
 
     pbar = tqdm(loader, desc=tqdm_desc, total=len(loader), position=1)
     for batch in loader:
+
+        end_i = start_i + loader.batch_size # type: ignore[arg-type]
 
         # For each image, for each feature, get heatmap of predictions
         with torch.no_grad():
@@ -428,10 +428,7 @@ def eval_net(
         H, W = hm_preds.shape[2], hm_preds.shape[3]
         rows = torch.div(idx, W, rounding_mode='floor')
         cols = idx % W
-
-        loc_preds = torch.zeros((hm_preds.shape[0], hm_preds.shape[1], 2), dtype=torch.float32, device=device)
-        loc_preds[:, :, 1] = rows.float()
-        loc_preds[:, :, 0] = cols.float()
+        loc_preds = torch.stack(tensors=[cols.float(),rows.float()],dim=2)
 
         # Get ground truth landmark locations
         loc_labels = batch["landmarks"].to(device)
@@ -439,8 +436,9 @@ def eval_net(
         # Get prediction error as pixel distance
         l2err = torch.sqrt(torch.sum((loc_preds - loc_labels) ** 2.0, dim=2))
 
-        err_dist[start_i : (start_i + l2err.shape[0])] = l2err
-        img_ids[start_i : (start_i + l2err.shape[0])] = batch["id"]
+        loc_preds_all[start_i:end_i, :, :] = loc_preds
+        err_dist[start_i : end_i] = l2err
+        img_ids[start_i : end_i] = batch["id"]
         start_i += l2err.shape[0]
 
         pbar.set_postfix(
@@ -454,4 +452,4 @@ def eval_net(
     # Restore training mode
     net.train()
 
-    return err_dist_mean, err_dist, img_ids, loc_preds
+    return err_dist_mean, err_dist, img_ids, loc_preds_all

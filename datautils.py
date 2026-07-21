@@ -1,14 +1,7 @@
 import os
 import requests
 import tarfile
-import numpy as np
-import matplotlib
-import matplotlib.pyplot as plt
 from pathlib import Path
-import json
-import glob
-import pandas as pd
-from datetime import datetime
 
 
 def download_data(

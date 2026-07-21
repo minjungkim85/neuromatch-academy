@@ -4,6 +4,7 @@ import json
 import numpy as np
 import cv2
 import visutils
+from torchvision import tv_tensors
 
 
 # @title COCODataset (torch.utils.data.Dataset)
@@ -21,7 +22,6 @@ class COCODataset(torch.utils.data.Dataset):
         label_sigma=3.0,
         transform=None,
         landmarks=None,
-        noise_sigma=None,
         mask_extent=None,
     ):
         """
@@ -64,9 +64,6 @@ class COCODataset(torch.utils.data.Dataset):
 
         # for data augmentation/rescaling
         self.transform = transform
-
-        # noise
-        self.noise_sigma = noise_sigma
 
         # occluding with a mask
         self.mask_extent = mask_extent
@@ -120,9 +117,6 @@ class COCODataset(torch.utils.data.Dataset):
             print("Cannot handle im type " + str(im.dtype))
             raise TypeError
 
-        if self.noise_sigma is not None:
-            im = self.add_noise(im, std=self.noise_sigma)
-
         if self.mask_extent is not None:
             im = self.add_mask(im, self.mask_extent)
 
@@ -138,8 +132,21 @@ class COCODataset(torch.utils.data.Dataset):
             self.ann["annotations"][item]["keypoints"], [self.nlandmarks_all, 3]
         )
         locs = locs[:, :2]
-        if self.landmarks is not None:
-            locs = locs[self.landmarks, :]
+
+        # Random transformations
+        if self.transform is not None:
+            # Written with Claude
+            im = tv_tensors.Image(im)
+            boxes = np.concatenate([locs, locs], axis=1)  # nlandmarks x 4, [x, y, x, y]
+            kps_as_boxes = tv_tensors.BoundingBoxes(
+                torch.from_numpy(boxes.astype(np.float32)),
+                format="XYXY",
+                canvas_size=im.shape[-2:],
+            ) # type: ignore
+            im, kps_as_boxes = self.transform(im, kps_as_boxes)
+            im = torch.as_tensor(im)
+            locs = kps_as_boxes.numpy()[:, :2]  # x, y back out
+
 
         # create heatmap target prediction
         heatmaps = self.make_heatmap_target(locs, imsz)

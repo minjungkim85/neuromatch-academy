@@ -1,0 +1,99 @@
+Epoch 1/20: 100%
+ 34/34 [00:17<00:00,  2.17it/s, loss_batch=0.0702, loss_epoch=12.2676, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.72it/s, l2err_mean=121.3240]
+Saving checkpoint to checkpoints/epoch_1_batch_34.pt.
+Epoch 2/20: 100%
+ 34/34 [00:16<00:00,  2.20it/s, loss_batch=0.0195, loss_epoch=1.1439, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.80it/s, l2err_mean=124.9068]
+Saving checkpoint to checkpoints/epoch_2_batch_34.pt.
+Epoch 3/20: 100%
+ 34/34 [00:16<00:00,  2.18it/s, loss_batch=0.0166, loss_epoch=0.6006, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.54it/s, l2err_mean=124.7940]
+Saving checkpoint to checkpoints/epoch_3_batch_34.pt.
+Epoch 4/20: 100%
+ 34/34 [00:19<00:00,  2.11it/s, loss_batch=0.0157, loss_epoch=0.5488, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.42it/s, l2err_mean=124.1893]
+Saving checkpoint to checkpoints/epoch_4_batch_34.pt.
+Epoch 5/20: 100%
+ 34/34 [00:17<00:00,  2.12it/s, loss_batch=0.0150, loss_epoch=0.5230, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.53it/s, l2err_mean=124.1467]
+Saving checkpoint to checkpoints/epoch_5_batch_34.pt.
+Epoch 6/20: 100%
+ 34/34 [00:17<00:00,  2.17it/s, loss_batch=0.0143, loss_epoch=0.4995, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.33it/s, l2err_mean=123.3189]
+Saving checkpoint to checkpoints/epoch_6_batch_34.pt.
+Epoch 7/20: 100%
+ 34/34 [00:17<00:00,  2.17it/s, loss_batch=0.0104, loss_epoch=0.4142, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.54it/s, l2err_mean=28.6267]
+Saving checkpoint to checkpoints/epoch_7_batch_34.pt.
+Epoch 8/20: 100%
+ 34/34 [00:16<00:00,  2.18it/s, loss_batch=0.0097, loss_epoch=0.3383, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.48it/s, l2err_mean=22.9993]
+Saving checkpoint to checkpoints/epoch_8_batch_34.pt.
+Epoch 9/20: 100%
+ 34/34 [00:17<00:00,  2.17it/s, loss_batch=0.0093, loss_epoch=0.3218, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.38it/s, l2err_mean=22.8026]
+Saving checkpoint to checkpoints/epoch_9_batch_34.pt.
+Epoch 10/20: 100%
+ 34/34 [00:17<00:00,  2.19it/s, loss_batch=0.0088, loss_epoch=0.3090, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.54it/s, l2err_mean=22.3992]
+Saving checkpoint to checkpoints/epoch_10_batch_34.pt.
+Epoch 11/20: 100%
+ 34/34 [00:17<00:00,  2.16it/s, loss_batch=0.0086, loss_epoch=0.2952, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.58it/s, l2err_mean=24.1798]
+Saving checkpoint to checkpoints/epoch_11_batch_34.pt.
+Epoch 12/20: 100%
+ 34/34 [00:17<00:00,  2.16it/s, loss_batch=0.0081, loss_epoch=0.2825, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.42it/s, l2err_mean=22.2060]
+Saving checkpoint to checkpoints/epoch_12_batch_34.pt.
+Epoch 13/20: 100%
+ 34/34 [00:17<00:00,  2.17it/s, loss_batch=0.0078, loss_epoch=0.2722, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.53it/s, l2err_mean=22.1090]
+Saving checkpoint to checkpoints/epoch_13_batch_34.pt.
+Epoch 14/20: 100%
+ 34/34 [00:17<00:00,  2.15it/s, loss_batch=0.0076, loss_epoch=0.2634, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.53it/s, l2err_mean=22.1321]
+Saving checkpoint to checkpoints/epoch_14_batch_34.pt.
+Epoch 15/20: 100%
+ 34/34 [00:17<00:00,  2.16it/s, loss_batch=0.0074, loss_epoch=0.2568, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.49it/s, l2err_mean=20.6345]
+Saving checkpoint to checkpoints/epoch_15_batch_34.pt.
+Epoch 16/20: 100%
+ 34/34 [00:17<00:00,  2.12it/s, loss_batch=0.0072, loss_epoch=0.2495, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.58it/s, l2err_mean=19.1769]
+Saving checkpoint to checkpoints/epoch_16_batch_34.pt.
+Epoch 17/20: 100%
+ 34/34 [00:17<00:00,  2.08it/s, loss_batch=0.0070, loss_epoch=0.2427, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.40it/s, l2err_mean=18.4792]
+Saving checkpoint to checkpoints/epoch_17_batch_34.pt.
+Epoch 18/20: 100%
+ 34/34 [00:17<00:00,  2.17it/s, loss_batch=0.0069, loss_epoch=0.2375, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.47it/s, l2err_mean=17.6139]
+Saving checkpoint to checkpoints/epoch_18_batch_34.pt.
+Epoch 19/20: 100%
+ 34/34 [00:17<00:00,  2.10it/s, loss_batch=0.0067, loss_epoch=0.2326, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.55it/s, l2err_mean=17.6756]
+Saving checkpoint to checkpoints/epoch_19_batch_34.pt.
+Epoch 20/20: 100%
+ 34/34 [00:17<00:00,  2.16it/s, loss_batch=0.0066, loss_epoch=0.2281, lr=1.0000e-03]
+Validation: 100%
+ 9/9 [00:01<00:00,  5.51it/s, l2err_mean=16.9927]

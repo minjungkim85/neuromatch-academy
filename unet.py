@@ -168,7 +168,6 @@ class UNet(nn.Module):
     def __repr__(self):
         return str(self)
 
-
     def get_device(self):
         # With Claude
         try:

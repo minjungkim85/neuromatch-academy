@@ -1,0 +1,40 @@
+Epoch 1/10: 100%|██████████| 3795/3795 [00:22<00:00, 172.36img/s, loss_batch=0.0033, loss_epoch=0.1308, lr=1.00e-03]
+loss (epoch) = 0.13080819766037166
+Running validation...
+Validation error: 25106.12752842813. Updated scheduler.
+Epoch 2/10: 100%|██████████| 3795/3795 [00:21<00:00, 178.82img/s, loss_batch=0.0033, loss_epoch=0.1245, lr=1.00e-03]
+loss (epoch) = 0.12449948745779693
+Running validation...
+Validation error: 8843.391895832992. Updated scheduler.
+Epoch 3/10: 100%|██████████| 3795/3795 [00:21<00:00, 178.28img/s, loss_batch=0.0032, loss_epoch=0.1236, lr=1.00e-03]
+loss (epoch) = 0.12364160199649632
+Running validation...
+Validation error: 9650.99392762368. Updated scheduler.
+Epoch 4/10: 100%|██████████| 3795/3795 [00:21<00:00, 175.50img/s, loss_batch=0.0033, loss_epoch=0.1231, lr=1.00e-03]
+loss (epoch) = 0.12308325618505478
+Running validation...
+Validation error: 8484.064685419537. Updated scheduler.
+Epoch 5/10: 100%|██████████| 3795/3795 [00:22<00:00, 172.50img/s, loss_batch=0.0032, loss_epoch=0.1224, lr=1.00e-04]
+loss (epoch) = 0.12240862147882581
+Running validation...
+Validation error: 8229.1456637857. Updated scheduler.
+Epoch 6/10: 100%|██████████| 3795/3795 [00:21<00:00, 175.84img/s, loss_batch=0.0032, loss_epoch=0.1222, lr=1.00e-04]
+loss (epoch) = 0.12222128780558705
+Running validation...
+Validation error: 8235.862958281432. Updated scheduler.
+Epoch 7/10: 100%|██████████| 3795/3795 [00:21<00:00, 177.47img/s, loss_batch=0.0032, loss_epoch=0.1222, lr=1.00e-04]
+loss (epoch) = 0.12221866357140243
+Running validation...
+Validation error: 8211.19054965498. Updated scheduler.
+Epoch 8/10: 100%|██████████| 3795/3795 [00:21<00:00, 173.10img/s, loss_batch=0.0032, loss_epoch=0.1234, lr=1.00e-05]
+loss (epoch) = 0.12340012402273715
+Running validation...
+Validation error: 8249.361548054145. Updated scheduler.
+Epoch 9/10: 100%|██████████| 3795/3795 [00:21<00:00, 174.77img/s, loss_batch=0.0032, loss_epoch=0.1221, lr=1.00e-05]
+loss (epoch) = 0.1220685550943017
+Running validation...
+Validation error: 8239.71352753878. Updated scheduler.
+Epoch 10/10: 100%|██████████| 3795/3795 [00:21<00:00, 179.43img/s, loss_batch=0.0032, loss_epoch=0.1221, lr=1.00e-05]
+loss (epoch) = 0.12205904023721814
+Running validation...
+Validation error: 8236.341207562982. Updated scheduler.
